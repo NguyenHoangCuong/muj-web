@@ -13,22 +13,22 @@
 ### Git a GitHub
 > 🚀 Jak na to: [návod krok za krokem](00-navod-github.md)
 
-- [ ] Mám účet na GitHubu
-- [ ] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
+- [x] Mám účet na GitHubu
+- [x] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
 - [ ] Umím do něj commitnout a pushnout
-- [ ] Mám zapnuté GitHub Pages a web se mi zobrazuje online
+- [x] Mám zapnuté GitHub Pages a web se mi zobrazuje online
 - [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
-- [ ] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
-- [ ] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
-- [ ] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
-- [ ] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
+- [x] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
+- [x] Každá stránka má `<!DOCTYPE html>`, `<html lang="cs">`, `<head>` a `<body>`
+- [x] Každá stránka má v `<head>` nastavené kódování `<meta charset="UTF-8">`
+- [x] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
 - [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
 - [ ] Texty jsou rozdělené do odstavců `<p>`
-- [ ] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
+- [x] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
 - [ ] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
