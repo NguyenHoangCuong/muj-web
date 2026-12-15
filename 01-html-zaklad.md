@@ -17,7 +17,7 @@
 - [x] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
 - [ ] Umím do něj commitnout a pushnout
 - [x] Mám zapnuté GitHub Pages a web se mi zobrazuje online
-- [ ] Mám alespoň **5 commitů** se srozumitelnou zprávou
+- [x] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
 ### Struktura stránek
 - [x] Web má alespoň **3 stránky**, hlavní se jmenuje `index.html`
@@ -26,15 +26,15 @@
 - [x] Každá stránka má vlastní `<title>`, který odpovídá jejímu obsahu
 
 ### Obsah
-- [ ] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
-- [ ] Texty jsou rozdělené do odstavců `<p>`
+- [x] Na každé stránce je jeden nadpis `<h1>` a alespoň jeden podnadpis `<h2>`
+- [x] Texty jsou rozdělené do odstavců `<p>`
 - [x] Na webu je alespoň jeden seznam (`<ul>` nebo `<ol>`)
 
 ### Tabulka
-- [ ] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
-- [ ] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
-- [ ] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
-- [ ] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
+- [x] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
+- [x] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
+- [x] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
+- [x] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
 
 > 💡 Tip: tabulka se hodí na menu s cenami, postavy a jejich vlastnosti, díly seriálu, otevírací dobu… Dlouhý text o jedné věci do tabulky nepatří, ten patří do odstavce.
 
@@ -44,7 +44,7 @@
 
 ### Odkazy
 - [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
-- [ ] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
+- [x] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
 - [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
 - [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
 
