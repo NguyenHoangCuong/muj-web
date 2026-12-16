@@ -15,7 +15,7 @@
 
 - [x] Mám účet na GitHubu
 - [x] Mám veřejný (public) repozitář, který se jmenuje přesně `muj-web`
-- [ ] Umím do něj commitnout a pushnout
+- [x] Umím do něj commitnout a pushnout
 - [x] Mám zapnuté GitHub Pages a web se mi zobrazuje online
 - [x] Mám alespoň **5 commitů** se srozumitelnou zprávou
 
@@ -43,24 +43,24 @@
 > - `colspan` (přes více **sloupců**): nadpis *Statistiky* nad sloupci síla / rychlost / životy, řádek *Řada 2* přes celou šířku tabulky, poznámka *Zavřeno* přes všechny časy v otevírací době
 
 ### Odkazy
-- [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
+- [x] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
 - [x] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
-- [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
-- [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
+- [x] Alespoň **1 odkaz na e-mail** (`mailto:`)
+- [x] Všechny odkazy fungují, žádný nevede „do prázdna“
 
 ### Obrázky
-- [ ] Na webu jsou alespoň **2 obrázky** (`<img>`)
-- [ ] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
-- [ ] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
-- [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
+- [x] Na webu jsou alespoň **2 obrázky** (`<img>`)
+- [x] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
+- [x] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
+- [x] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
 
 ### Validace
 Prohlížeč ti zobrazí stránku, i když je v ní chyba. Jiné prohlížeče, vyhledávače nebo čtečky pro nevidomé si s ní ale nemusí poradit. Proto se HTML kontroluje **validátorem**.
 
-- [ ] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
-- [ ] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
+- [x] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
+- [x] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
 
 ---
 
