@@ -93,8 +93,8 @@ Příklad:
 
 Stránku jde rozdělit na části i tagy, které popisují, **co** daná část je.
 
-- [ ] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
-- [ ] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
+- [x] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
+- [x] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
 
 > 📖 Kde hledat: [Struktura dokumentu a webu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents) nebo [HTML Semantic Elements (W3Schools)](https://www.w3schools.com/html/html5_semantic_elements.asp)
 
@@ -124,10 +124,10 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ## 🏁 Odevzdání
 
-- [ ] Všechny body základu a challenge jsou odškrtnuté
-- [ ] Vše je commitnuté a pushnuté na GitHub
-- [ ] Web běží na GitHub Pages
-- [ ] Poslední commit je označený tagem `v1`
+- [x] Všechny body základu a challenge jsou odškrtnuté
+- [x] Vše je commitnuté a pushnuté na GitHub
+- [x] Web běží na GitHub Pages
+- [x] Poslední commit je označený tagem `v1`
 
 Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
 
